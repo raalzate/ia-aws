@@ -30,7 +30,7 @@
 
 **CRITICAL**: No user story work can begin until this phase is complete
 
-- [ ] T007 Define IAM execution roles in `features/015-security-guardrails/templates/main.yaml` ()
+- [ ] T007 Define IAM execution roles (Lambda, Bedrock) in `features/015-security-guardrails/templates/main.yaml`
 - [ ] T008 [P] Add CloudFormation Parameters and Outputs sections to `features/015-security-guardrails/templates/main.yaml`
 - [ ] T009 Run `cfn-lint features/015-security-guardrails/templates/main.yaml` and fix all linting errors
 - [ ] T010 Validate template deploys with `bash features/015-security-guardrails/scripts/deploy.sh` reaching CREATE_COMPLETE
@@ -39,32 +39,32 @@
 
 ---
 
-## Phase 3: User Story 1 —  (Priority: P1) — MVP
+## Phase 3: User Story 1 — Pre-Inference Query Interception and Blocking (Priority: P1) — MVP
 
 **Goal**: Deliver the core P1 value — first independently testable slice
-**Acceptance scenarios**: [TS-0, TS-1, TS-2]
+**Acceptance scenarios**: [TS-141, TS-142, TS-143]
 
 ### CloudFormation Resources for US1
 
-- [ ] T011 [US1] Add primary AWS service resources to `features/015-security-guardrails/templates/main.yaml` for 
+- [ ] T011 [US1] Add primary AWS service resources (Lambda, Bedrock) to `features/015-security-guardrails/templates/main.yaml` for US1
 - [ ] T012 [P] [US1] Create Lambda handler `features/015-security-guardrails/scripts/` for US1 logic (if applicable)
 - [ ] T013 [US1] Wire Lambda function resource and event source in `features/015-security-guardrails/templates/main.yaml`
 - [ ] T014 [US1] Deploy updated stack and verify US1 resources reach ACTIVE/AVAILABLE state (depends on T011, T012, T013)
 
 ### Validation for US1
 
-- [ ] T015 [US1] Execute acceptance scenario TS-0 manually per `features/015-security-guardrails/KATA.md` (depends on T014)
-- [ ] T016 [US1] Execute acceptance scenario TS-1 manually and document outcome (depends on T014)
-- [ ] T017 [P] [US1] Execute error scenario TS-2 and verify graceful handling (depends on T014)
+- [ ] T015 [US1] Execute acceptance scenario TS-141 manually per `features/015-security-guardrails/KATA.md` (depends on T014)
+- [ ] T016 [US1] Execute acceptance scenario TS-142 manually and document outcome (depends on T014)
+- [ ] T017 [P] [US1] Execute acceptance scenario TS-143 and verify graceful handling (depends on T014)
 
 **Checkpoint**: US1 validated — story 1 complete, system delivers primary value
 
 ---
 
-## Phase 4: User Story 2 —  (Priority: P2)
+## Phase 4: User Story 2 — Security Policy Configuration and Management (Priority: P2)
 
 **Goal**: Add P2 capability building on US1 foundation
-**Acceptance scenarios**: [TS-3, TS-4]
+**Acceptance scenarios**: [TS-145, TS-145]
 
 ### CloudFormation Resources for US2
 
@@ -74,17 +74,17 @@
 
 ### Validation for US2
 
-- [ ] T021 [US2] Execute acceptance scenario TS-3 manually (depends on T020)
-- [ ] T022 [P] [US2] Execute acceptance scenario TS-4 and document outcome (depends on T020)
+- [ ] T021 [US2] Execute acceptance scenario TS-145 manually (depends on T020)
+- [ ] T022 [P] [US2] Execute acceptance scenario TS-145 and document outcome (depends on T020)
 
 **Checkpoint**: US2 validated — P2 capability delivered
 
 ---
 
-## Phase 5: User Story 3 —  (Priority: P3)
+## Phase 5: User Story 3 — Security Event Logging and Alerting (Priority: P3)
 
 **Goal**: Complete P3 capability and monitoring
-**Acceptance scenarios**: [TS-5, TS-6]
+**Acceptance scenarios**: [TS-146, TS-147]
 
 ### CloudFormation Resources for US3
 
@@ -94,8 +94,8 @@
 
 ### Validation for US3
 
-- [ ] T026 [US3] Execute acceptance scenario TS-5 manually (depends on T025)
-- [ ] T027 [P] [US3] Execute acceptance scenario TS-6 and document outcome (depends on T025)
+- [ ] T026 [US3] Execute acceptance scenario TS-146 manually (depends on T025)
+- [ ] T027 [P] [US3] Execute acceptance scenario TS-147 and document outcome (depends on T025)
 
 **Checkpoint**: US3 validated — all user stories complete
 

@@ -8,8 +8,8 @@
 
 | ID | Category | Severity | Location(s) | Summary | Recommendation |
 |----|----------|----------|-------------|---------|----------------|
-| F01 | Underspecification | CRITICAL | specs/010-product-catalog-cdc/tasks.md (Phase 3-5 headers) | Empty user story titles in phase headers — "User Story 1 —  (Priority: P1)" with no title text | Populate US titles from spec.md user story names into tasks.md phase headers |
-| F02 | Inconsistency | CRITICAL | specs/010-product-catalog-cdc/tasks.md (T015-T027) | Invalid TS references: tasks reference TS-0, TS-1, TS-2 through TS-6 which do not exist. Actual TS IDs are TS-092 to TS-101 | Replace all TS-0..TS-6 references with actual TS-XXX IDs from .feature files |
+| F01 | Underspecification | ~~CRITICAL~~ RESOLVED | specs/010-product-catalog-cdc/tasks.md (Phase 3-5 headers) | Empty user story titles in phase headers — "User Story 1 —  (Priority: P1)" with no title text | Populate US titles from spec.md user story names into tasks.md phase headers |
+| F02 | Inconsistency | ~~CRITICAL~~ RESOLVED | specs/010-product-catalog-cdc/tasks.md (T015-T027) | Invalid TS references: tasks reference TS-0, TS-1, TS-2 through TS-6 which do not exist. Actual TS IDs are TS-092 to TS-101 | Replace all TS-0..TS-6 references with actual TS-XXX IDs from .feature files |
 | F03 | Underspecification | HIGH | specs/010-product-catalog-cdc/tasks.md (T007, T011) | Empty inline descriptions — T007 ends with "()" and T011 ends with "for " — missing resource/role names | Fill in specific AWS resource types and IAM role purposes from plan.md |
 | F04 | Coverage Gaps | HIGH | specs/010-product-catalog-cdc/plan.md | Zero FR-XXX or SC-XXX references in plan.md — no traceability from plan back to spec requirements | Add requirement ID references (FR-001..FR-007, SC-001..SC-005) to relevant plan.md sections |
 | F05 | Ambiguity | MEDIUM | specs/010-product-catalog-cdc/tasks.md (T011-T013, T018-T019, T023-T024) | Generic task descriptions identical across all 20 features — no feature-specific AWS services, resources, or component names mentioned | Customize task descriptions with feature-specific resource names from plan.md architecture |
@@ -63,15 +63,16 @@ No phase separation violations detected. Constitution contains governance only; 
 - **Total tasks**: 36
 - **Requirement coverage**: 0% direct (all task-requirement links are generic or broken)
 - **Ambiguity count**: 5 (empty titles, empty descriptions, generic tasks)
-- **Critical issues**: 2
+- **Critical issues**: 0
 - **High issues**: 3
 - **Medium issues**: 2
 - **Low issues**: 0
 
-**Health Score**: 41/100 (→ stable)
+**Health Score**: 81/100 (↑ improving) (→ stable)
 
 ## Score History
 
 | Run | Score | Coverage | Critical | High | Medium | Low | Total |
 |-----|-------|----------|----------|------|--------|-----|-------|
 | 2026-03-24T00:00:00Z | 41 | 0% | 2 | 3 | 2 | 0 | 8 |
+| 2026-03-24T00:01:00Z | 81 | 0% | 0 | 3 | 2 | 0 | 8 |

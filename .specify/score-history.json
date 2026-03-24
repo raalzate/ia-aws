@@ -1,62 +1,442 @@
 {
   "001-rag-assistant": [
-    { "timestamp": "2026-03-24T00:00:00Z", "score": 46, "coverage_pct": 0, "critical": 2, "high": 2, "medium": 2, "low": 0, "total_findings": 7 }
+    {
+      "timestamp": "2026-03-24T00:00:00Z",
+      "score": 46,
+      "coverage_pct": 0,
+      "critical": 2,
+      "high": 2,
+      "medium": 2,
+      "low": 0,
+      "total_findings": 7
+    },
+    {
+      "timestamp": "2026-03-24T00:01:00Z",
+      "score": 86,
+      "coverage_pct": 0,
+      "critical": 0,
+      "high": 2,
+      "medium": 2,
+      "low": 0,
+      "total_findings": 7
+    }
   ],
   "002-ticket-summarization": [
-    { "timestamp": "2026-03-24T00:00:00Z", "score": 46, "coverage_pct": 0, "critical": 2, "high": 2, "medium": 2, "low": 0, "total_findings": 7 }
+    {
+      "timestamp": "2026-03-24T00:00:00Z",
+      "score": 46,
+      "coverage_pct": 0,
+      "critical": 2,
+      "high": 2,
+      "medium": 2,
+      "low": 0,
+      "total_findings": 7
+    },
+    {
+      "timestamp": "2026-03-24T00:01:00Z",
+      "score": 86,
+      "coverage_pct": 0,
+      "critical": 0,
+      "high": 2,
+      "medium": 2,
+      "low": 0,
+      "total_findings": 7
+    }
   ],
   "003-financial-model-lifecycle": [
-    { "timestamp": "2026-03-24T00:00:00Z", "score": 46, "coverage_pct": 0, "critical": 2, "high": 2, "medium": 2, "low": 0, "total_findings": 7 }
+    {
+      "timestamp": "2026-03-24T00:00:00Z",
+      "score": 46,
+      "coverage_pct": 0,
+      "critical": 2,
+      "high": 2,
+      "medium": 2,
+      "low": 0,
+      "total_findings": 7
+    },
+    {
+      "timestamp": "2026-03-24T00:01:00Z",
+      "score": 86,
+      "coverage_pct": 0,
+      "critical": 0,
+      "high": 2,
+      "medium": 2,
+      "low": 0,
+      "total_findings": 7
+    }
   ],
   "004-document-validation-rag": [
-    { "timestamp": "2026-03-24T00:00:00Z", "score": 46, "coverage_pct": 0, "critical": 2, "high": 2, "medium": 2, "low": 0, "total_findings": 7 }
+    {
+      "timestamp": "2026-03-24T00:00:00Z",
+      "score": 46,
+      "coverage_pct": 0,
+      "critical": 2,
+      "high": 2,
+      "medium": 2,
+      "low": 0,
+      "total_findings": 7
+    },
+    {
+      "timestamp": "2026-03-24T00:01:00Z",
+      "score": 86,
+      "coverage_pct": 0,
+      "critical": 0,
+      "high": 2,
+      "medium": 2,
+      "low": 0,
+      "total_findings": 7
+    }
   ],
   "005-multimodal-call-summarization": [
-    { "timestamp": "2026-03-24T00:00:00Z", "score": 46, "coverage_pct": 0, "critical": 2, "high": 2, "medium": 2, "low": 0, "total_findings": 7 }
+    {
+      "timestamp": "2026-03-24T00:00:00Z",
+      "score": 46,
+      "coverage_pct": 0,
+      "critical": 2,
+      "high": 2,
+      "medium": 2,
+      "low": 0,
+      "total_findings": 7
+    },
+    {
+      "timestamp": "2026-03-24T00:01:00Z",
+      "score": 86,
+      "coverage_pct": 0,
+      "critical": 0,
+      "high": 2,
+      "medium": 2,
+      "low": 0,
+      "total_findings": 7
+    }
   ],
   "006-model-fallback-architecture": [
-    { "timestamp": "2026-03-24T00:00:00Z", "score": 46, "coverage_pct": 0, "critical": 2, "high": 2, "medium": 2, "low": 0, "total_findings": 7 }
+    {
+      "timestamp": "2026-03-24T00:00:00Z",
+      "score": 46,
+      "coverage_pct": 0,
+      "critical": 2,
+      "high": 2,
+      "medium": 2,
+      "low": 0,
+      "total_findings": 7
+    },
+    {
+      "timestamp": "2026-03-24T00:01:00Z",
+      "score": 86,
+      "coverage_pct": 0,
+      "critical": 0,
+      "high": 2,
+      "medium": 2,
+      "low": 0,
+      "total_findings": 7
+    }
   ],
   "007-dynamic-model-routing": [
-    { "timestamp": "2026-03-24T00:00:00Z", "score": 46, "coverage_pct": 0, "critical": 2, "high": 2, "medium": 2, "low": 0, "total_findings": 7 }
+    {
+      "timestamp": "2026-03-24T00:00:00Z",
+      "score": 46,
+      "coverage_pct": 0,
+      "critical": 2,
+      "high": 2,
+      "medium": 2,
+      "low": 0,
+      "total_findings": 7
+    },
+    {
+      "timestamp": "2026-03-24T00:01:00Z",
+      "score": 86,
+      "coverage_pct": 0,
+      "critical": 0,
+      "high": 2,
+      "medium": 2,
+      "low": 0,
+      "total_findings": 7
+    }
   ],
   "008-managed-knowledge-base": [
-    { "timestamp": "2026-03-24T00:00:00Z", "score": 46, "coverage_pct": 0, "critical": 2, "high": 2, "medium": 2, "low": 0, "total_findings": 7 }
+    {
+      "timestamp": "2026-03-24T00:00:00Z",
+      "score": 46,
+      "coverage_pct": 0,
+      "critical": 2,
+      "high": 2,
+      "medium": 2,
+      "low": 0,
+      "total_findings": 7
+    },
+    {
+      "timestamp": "2026-03-24T00:01:00Z",
+      "score": 86,
+      "coverage_pct": 0,
+      "critical": 0,
+      "high": 2,
+      "medium": 2,
+      "low": 0,
+      "total_findings": 7
+    }
   ],
   "009-wiki-vector-integration": [
-    { "timestamp": "2026-03-24T00:00:00Z", "score": 46, "coverage_pct": 0, "critical": 2, "high": 2, "medium": 2, "low": 0, "total_findings": 7 }
+    {
+      "timestamp": "2026-03-24T00:00:00Z",
+      "score": 46,
+      "coverage_pct": 0,
+      "critical": 2,
+      "high": 2,
+      "medium": 2,
+      "low": 0,
+      "total_findings": 7
+    },
+    {
+      "timestamp": "2026-03-24T00:01:00Z",
+      "score": 86,
+      "coverage_pct": 0,
+      "critical": 0,
+      "high": 2,
+      "medium": 2,
+      "low": 0,
+      "total_findings": 7
+    }
   ],
   "010-product-catalog-cdc": [
-    { "timestamp": "2026-03-24T00:00:00Z", "score": 41, "coverage_pct": 0, "critical": 2, "high": 3, "medium": 2, "low": 0, "total_findings": 8 }
+    {
+      "timestamp": "2026-03-24T00:00:00Z",
+      "score": 41,
+      "coverage_pct": 0,
+      "critical": 2,
+      "high": 3,
+      "medium": 2,
+      "low": 0,
+      "total_findings": 8
+    },
+    {
+      "timestamp": "2026-03-24T00:01:00Z",
+      "score": 81,
+      "coverage_pct": 0,
+      "critical": 0,
+      "high": 3,
+      "medium": 2,
+      "low": 0,
+      "total_findings": 8
+    }
   ],
   "011-multi-agent-orchestration": [
-    { "timestamp": "2026-03-24T00:00:00Z", "score": 41, "coverage_pct": 0, "critical": 2, "high": 3, "medium": 2, "low": 0, "total_findings": 8 }
+    {
+      "timestamp": "2026-03-24T00:00:00Z",
+      "score": 41,
+      "coverage_pct": 0,
+      "critical": 2,
+      "high": 3,
+      "medium": 2,
+      "low": 0,
+      "total_findings": 8
+    },
+    {
+      "timestamp": "2026-03-24T00:01:00Z",
+      "score": 81,
+      "coverage_pct": 0,
+      "critical": 0,
+      "high": 3,
+      "medium": 2,
+      "low": 0,
+      "total_findings": 8
+    }
   ],
   "012-react-orchestration": [
-    { "timestamp": "2026-03-24T00:00:00Z", "score": 46, "coverage_pct": 0, "critical": 2, "high": 2, "medium": 2, "low": 0, "total_findings": 7 }
+    {
+      "timestamp": "2026-03-24T00:00:00Z",
+      "score": 46,
+      "coverage_pct": 0,
+      "critical": 2,
+      "high": 2,
+      "medium": 2,
+      "low": 0,
+      "total_findings": 7
+    },
+    {
+      "timestamp": "2026-03-24T00:01:00Z",
+      "score": 86,
+      "coverage_pct": 0,
+      "critical": 0,
+      "high": 2,
+      "medium": 2,
+      "low": 0,
+      "total_findings": 7
+    }
   ],
   "013-human-in-the-loop": [
-    { "timestamp": "2026-03-24T00:00:00Z", "score": 46, "coverage_pct": 0, "critical": 2, "high": 2, "medium": 2, "low": 0, "total_findings": 7 }
+    {
+      "timestamp": "2026-03-24T00:00:00Z",
+      "score": 46,
+      "coverage_pct": 0,
+      "critical": 2,
+      "high": 2,
+      "medium": 2,
+      "low": 0,
+      "total_findings": 7
+    },
+    {
+      "timestamp": "2026-03-24T00:01:00Z",
+      "score": 86,
+      "coverage_pct": 0,
+      "critical": 0,
+      "high": 2,
+      "medium": 2,
+      "low": 0,
+      "total_findings": 7
+    }
   ],
   "014-pii-detection-masking": [
-    { "timestamp": "2026-03-24T00:00:00Z", "score": 46, "coverage_pct": 0, "critical": 2, "high": 2, "medium": 2, "low": 0, "total_findings": 7 }
+    {
+      "timestamp": "2026-03-24T00:00:00Z",
+      "score": 46,
+      "coverage_pct": 0,
+      "critical": 2,
+      "high": 2,
+      "medium": 2,
+      "low": 0,
+      "total_findings": 7
+    },
+    {
+      "timestamp": "2026-03-24T00:01:00Z",
+      "score": 86,
+      "coverage_pct": 0,
+      "critical": 0,
+      "high": 2,
+      "medium": 2,
+      "low": 0,
+      "total_findings": 7
+    }
   ],
   "015-security-guardrails": [
-    { "timestamp": "2026-03-24T00:00:00Z", "score": 46, "coverage_pct": 0, "critical": 2, "high": 2, "medium": 2, "low": 0, "total_findings": 7 }
+    {
+      "timestamp": "2026-03-24T00:00:00Z",
+      "score": 46,
+      "coverage_pct": 0,
+      "critical": 2,
+      "high": 2,
+      "medium": 2,
+      "low": 0,
+      "total_findings": 7
+    },
+    {
+      "timestamp": "2026-03-24T00:01:00Z",
+      "score": 86,
+      "coverage_pct": 0,
+      "critical": 0,
+      "high": 2,
+      "medium": 2,
+      "low": 0,
+      "total_findings": 7
+    }
   ],
   "016-websocket-streaming": [
-    { "timestamp": "2026-03-24T00:00:00Z", "score": 46, "coverage_pct": 0, "critical": 2, "high": 2, "medium": 2, "low": 0, "total_findings": 7 }
+    {
+      "timestamp": "2026-03-24T00:00:00Z",
+      "score": 46,
+      "coverage_pct": 0,
+      "critical": 2,
+      "high": 2,
+      "medium": 2,
+      "low": 0,
+      "total_findings": 7
+    },
+    {
+      "timestamp": "2026-03-24T00:01:00Z",
+      "score": 86,
+      "coverage_pct": 0,
+      "critical": 0,
+      "high": 2,
+      "medium": 2,
+      "low": 0,
+      "total_findings": 7
+    }
   ],
   "017-hybrid-search-reranking": [
-    { "timestamp": "2026-03-24T00:00:00Z", "score": 46, "coverage_pct": 0, "critical": 2, "high": 2, "medium": 2, "low": 0, "total_findings": 7 }
+    {
+      "timestamp": "2026-03-24T00:00:00Z",
+      "score": 46,
+      "coverage_pct": 0,
+      "critical": 2,
+      "high": 2,
+      "medium": 2,
+      "low": 0,
+      "total_findings": 7
+    },
+    {
+      "timestamp": "2026-03-24T00:01:00Z",
+      "score": 86,
+      "coverage_pct": 0,
+      "critical": 0,
+      "high": 2,
+      "medium": 2,
+      "low": 0,
+      "total_findings": 7
+    }
   ],
   "018-token-cost-monitoring": [
-    { "timestamp": "2026-03-24T00:00:00Z", "score": 46, "coverage_pct": 0, "critical": 2, "high": 2, "medium": 2, "low": 0, "total_findings": 7 }
+    {
+      "timestamp": "2026-03-24T00:00:00Z",
+      "score": 46,
+      "coverage_pct": 0,
+      "critical": 2,
+      "high": 2,
+      "medium": 2,
+      "low": 0,
+      "total_findings": 7
+    },
+    {
+      "timestamp": "2026-03-24T00:01:00Z",
+      "score": 86,
+      "coverage_pct": 0,
+      "critical": 0,
+      "high": 2,
+      "medium": 2,
+      "low": 0,
+      "total_findings": 7
+    }
   ],
   "019-model-evaluation-ab": [
-    { "timestamp": "2026-03-24T00:00:00Z", "score": 46, "coverage_pct": 0, "critical": 2, "high": 2, "medium": 2, "low": 0, "total_findings": 7 }
+    {
+      "timestamp": "2026-03-24T00:00:00Z",
+      "score": 46,
+      "coverage_pct": 0,
+      "critical": 2,
+      "high": 2,
+      "medium": 2,
+      "low": 0,
+      "total_findings": 7
+    },
+    {
+      "timestamp": "2026-03-24T00:01:00Z",
+      "score": 86,
+      "coverage_pct": 0,
+      "critical": 0,
+      "high": 2,
+      "medium": 2,
+      "low": 0,
+      "total_findings": 7
+    }
   ],
   "020-shadow-deployment": [
-    { "timestamp": "2026-03-24T00:00:00Z", "score": 46, "coverage_pct": 0, "critical": 2, "high": 2, "medium": 2, "low": 0, "total_findings": 7 }
+    {
+      "timestamp": "2026-03-24T00:00:00Z",
+      "score": 46,
+      "coverage_pct": 0,
+      "critical": 2,
+      "high": 2,
+      "medium": 2,
+      "low": 0,
+      "total_findings": 7
+    },
+    {
+      "timestamp": "2026-03-24T00:01:00Z",
+      "score": 86,
+      "coverage_pct": 0,
+      "critical": 0,
+      "high": 2,
+      "medium": 2,
+      "low": 0,
+      "total_findings": 7
+    }
   ]
 }

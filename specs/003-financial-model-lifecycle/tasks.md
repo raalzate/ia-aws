@@ -30,7 +30,7 @@
 
 **CRITICAL**: No user story work can begin until this phase is complete
 
-- [ ] T007 Define IAM execution roles in `features/003-financial-model-lifecycle/templates/main.yaml` ()
+- [ ] T007 Define IAM execution roles (Lambda, SageMaker, S3, CodePipeline, Bedrock) in `features/003-financial-model-lifecycle/templates/main.yaml`
 - [ ] T008 [P] Add CloudFormation Parameters and Outputs sections to `features/003-financial-model-lifecycle/templates/main.yaml`
 - [ ] T009 Run `cfn-lint features/003-financial-model-lifecycle/templates/main.yaml` and fix all linting errors
 - [ ] T010 Validate template deploys with `bash features/003-financial-model-lifecycle/scripts/deploy.sh` reaching CREATE_COMPLETE
@@ -39,32 +39,32 @@
 
 ---
 
-## Phase 3: User Story 1 —  (Priority: P1) — MVP
+## Phase 3: User Story 1 — Automatically Re-train a Financial Domain Model (Priority: P1) — MVP
 
 **Goal**: Deliver the core P1 value — first independently testable slice
-**Acceptance scenarios**: [TS-0, TS-1, TS-2]
+**Acceptance scenarios**: [TS-022, TS-023, TS-024]
 
 ### CloudFormation Resources for US1
 
-- [ ] T011 [US1] Add primary AWS service resources to `features/003-financial-model-lifecycle/templates/main.yaml` for 
+- [ ] T011 [US1] Add primary AWS service resources (Lambda, SageMaker, S3, CodePipeline, Bedrock) to `features/003-financial-model-lifecycle/templates/main.yaml` for US1
 - [ ] T012 [P] [US1] Create Lambda handler `features/003-financial-model-lifecycle/scripts/` for US1 logic (if applicable)
 - [ ] T013 [US1] Wire Lambda function resource and event source in `features/003-financial-model-lifecycle/templates/main.yaml`
 - [ ] T014 [US1] Deploy updated stack and verify US1 resources reach ACTIVE/AVAILABLE state (depends on T011, T012, T013)
 
 ### Validation for US1
 
-- [ ] T015 [US1] Execute acceptance scenario TS-0 manually per `features/003-financial-model-lifecycle/KATA.md` (depends on T014)
-- [ ] T016 [US1] Execute acceptance scenario TS-1 manually and document outcome (depends on T014)
-- [ ] T017 [P] [US1] Execute error scenario TS-2 and verify graceful handling (depends on T014)
+- [ ] T015 [US1] Execute acceptance scenario TS-022 manually per `features/003-financial-model-lifecycle/KATA.md` (depends on T014)
+- [ ] T016 [US1] Execute acceptance scenario TS-023 manually and document outcome (depends on T014)
+- [ ] T017 [P] [US1] Execute acceptance scenario TS-024 and verify graceful handling (depends on T014)
 
 **Checkpoint**: US1 validated — story 1 complete, system delivers primary value
 
 ---
 
-## Phase 4: User Story 2 —  (Priority: P2)
+## Phase 4: User Story 2 — Register and Version Every Model Produced (Priority: P2)
 
 **Goal**: Add P2 capability building on US1 foundation
-**Acceptance scenarios**: [TS-3, TS-4]
+**Acceptance scenarios**: [TS-025, TS-026]
 
 ### CloudFormation Resources for US2
 
@@ -74,17 +74,17 @@
 
 ### Validation for US2
 
-- [ ] T021 [US2] Execute acceptance scenario TS-3 manually (depends on T020)
-- [ ] T022 [P] [US2] Execute acceptance scenario TS-4 and document outcome (depends on T020)
+- [ ] T021 [US2] Execute acceptance scenario TS-025 manually (depends on T020)
+- [ ] T022 [P] [US2] Execute acceptance scenario TS-026 and document outcome (depends on T020)
 
 **Checkpoint**: US2 validated — P2 capability delivered
 
 ---
 
-## Phase 5: User Story 3 —  (Priority: P3)
+## Phase 5: User Story 3 — Approve a Model Before Production Deployment (Priority: P3)
 
 **Goal**: Complete P3 capability and monitoring
-**Acceptance scenarios**: [TS-5, TS-6]
+**Acceptance scenarios**: [TS-028, TS-029]
 
 ### CloudFormation Resources for US3
 
@@ -94,8 +94,8 @@
 
 ### Validation for US3
 
-- [ ] T026 [US3] Execute acceptance scenario TS-5 manually (depends on T025)
-- [ ] T027 [P] [US3] Execute acceptance scenario TS-6 and document outcome (depends on T025)
+- [ ] T026 [US3] Execute acceptance scenario TS-028 manually (depends on T025)
+- [ ] T027 [P] [US3] Execute acceptance scenario TS-029 and document outcome (depends on T025)
 
 **Checkpoint**: US3 validated — all user stories complete
 
