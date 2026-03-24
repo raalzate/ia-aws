@@ -1,3 +1,32 @@
 {
-  "tdd_determination": "optional"
+  "tdd_determination": "optional",
+  "planview": {
+    "nodeClassifications": {
+      "API Gateway": "server",
+      "API Gateway WebSocket": "server",
+      "Lambda": "server",
+      "Step Functions": "server",
+      "Bedrock FM": "external",
+      "Bedrock Knowledge Base": "external",
+      "Bedrock Agents": "external",
+      "Bedrock Guardrails": "external",
+      "Bedrock Re-ranker": "external",
+      "Bedrock Model Evaluation": "external",
+      "S3": "storage",
+      "DynamoDB": "storage",
+      "OpenSearch Serverless": "storage",
+      "CloudWatch": "server",
+      "SageMaker": "server",
+      "Transcribe": "external",
+      "Comprehend": "external",
+      "Glue Data Quality": "server",
+      "AppConfig": "server",
+      "EventBridge": "server",
+      "SNS": "server",
+      "CodePipeline": "server",
+      "User": "client",
+      "Client": "client",
+      "Wiki API": "external"
+    }
+  }
 }
