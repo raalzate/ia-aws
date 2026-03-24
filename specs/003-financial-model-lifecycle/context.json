@@ -1,0 +1,8 @@
+{
+  "testify": {
+    "assertion_hash": "131564e3ce66f62be0630c9a38b7665a4ef7ad6d29a2289a14fa50e41b7bdb12",
+    "generated_at": "2026-03-24T19:09:46Z",
+    "features_dir": "specs/003-financial-model-lifecycle//tests/features",
+    "file_count": 3
+  }
+}

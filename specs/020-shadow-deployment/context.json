@@ -1,0 +1,8 @@
+{
+  "testify": {
+    "assertion_hash": "de988dc30c256cba894a5d81d5444433b423372ab2e884a96c936ad9cd804a36",
+    "generated_at": "2026-03-24T19:09:48Z",
+    "features_dir": "specs/020-shadow-deployment//tests/features",
+    "file_count": 3
+  }
+}

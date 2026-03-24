@@ -1,0 +1,8 @@
+{
+  "testify": {
+    "assertion_hash": "07a0678e4319d91984261f28558abc68a919eb5c08a5edbea861128bacb8e7eb",
+    "generated_at": "2026-03-24T19:09:47Z",
+    "features_dir": "specs/016-websocket-streaming//tests/features",
+    "file_count": 3
+  }
+}

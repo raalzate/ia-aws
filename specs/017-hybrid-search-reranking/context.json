@@ -1,0 +1,8 @@
+{
+  "testify": {
+    "assertion_hash": "f547336d898a41ff3e6fde34154d7c45e39685c0b42cce547e0f71d0a97ef403",
+    "generated_at": "2026-03-24T19:09:47Z",
+    "features_dir": "specs/017-hybrid-search-reranking//tests/features",
+    "file_count": 3
+  }
+}

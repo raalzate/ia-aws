@@ -1,0 +1,8 @@
+{
+  "testify": {
+    "assertion_hash": "b7325cb9207d3feed078a4d2f1089d3d493c3a8bbe947e4be54cbd921ddc7cf5",
+    "generated_at": "2026-03-24T19:09:46Z",
+    "features_dir": "specs/005-multimodal-call-summarization//tests/features",
+    "file_count": 3
+  }
+}

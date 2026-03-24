@@ -1,0 +1,8 @@
+{
+  "testify": {
+    "assertion_hash": "30cc8a6407f14af1d4a103efc459ba29fa7fd85524e5a5e841646e1dbeefb713",
+    "generated_at": "2026-03-24T19:09:47Z",
+    "features_dir": "specs/013-human-in-the-loop//tests/features",
+    "file_count": 3
+  }
+}

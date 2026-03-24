@@ -1,0 +1,8 @@
+{
+  "testify": {
+    "assertion_hash": "c2f40c15d612f8d1e5e16e011ccba01de59fee858ac5cfd2e60198f517eb3306",
+    "generated_at": "2026-03-24T19:09:47Z",
+    "features_dir": "specs/010-product-catalog-cdc//tests/features",
+    "file_count": 3
+  }
+}

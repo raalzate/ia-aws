@@ -1,0 +1,8 @@
+{
+  "testify": {
+    "assertion_hash": "a0740250e51502df92d477ea84a43e304362912c66efc6fab10b7f392116d82f",
+    "generated_at": "2026-03-24T19:09:47Z",
+    "features_dir": "specs/009-wiki-vector-integration//tests/features",
+    "file_count": 3
+  }
+}

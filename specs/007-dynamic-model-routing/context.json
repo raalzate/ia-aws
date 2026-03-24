@@ -1,0 +1,8 @@
+{
+  "testify": {
+    "assertion_hash": "877fa3793c71b93dea5fb281b95763e79614ea3abcd6b98289c9228d35ce39ae",
+    "generated_at": "2026-03-24T19:09:47Z",
+    "features_dir": "specs/007-dynamic-model-routing//tests/features",
+    "file_count": 3
+  }
+}

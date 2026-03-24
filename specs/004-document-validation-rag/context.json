@@ -1,0 +1,8 @@
+{
+  "testify": {
+    "assertion_hash": "9ee8552146c8f0282312d0b28e9c2b8c1eecc7d60fc7b993cba9d776a07645fb",
+    "generated_at": "2026-03-24T19:09:46Z",
+    "features_dir": "specs/004-document-validation-rag//tests/features",
+    "file_count": 3
+  }
+}

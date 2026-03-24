@@ -1,0 +1,8 @@
+{
+  "testify": {
+    "assertion_hash": "927cdcc0a3333e49a8966494b07ca852559c906844f9c02d6f2fab1872008fa6",
+    "generated_at": "2026-03-24T19:09:47Z",
+    "features_dir": "specs/015-security-guardrails//tests/features",
+    "file_count": 3
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "testify": {
+    "assertion_hash": "854c679caa715910512041489048d31a8807ff59579db00d8c09fc277a26cb1e",
+    "generated_at": "2026-03-24T19:09:48Z",
+    "features_dir": "specs/018-token-cost-monitoring//tests/features",
+    "file_count": 3
+  }
+}

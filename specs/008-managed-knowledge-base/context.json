@@ -1,0 +1,8 @@
+{
+  "testify": {
+    "assertion_hash": "d5305e26b0beb8fa587e9c0a71c0470da83b030c9626249dd4b707475b5eacf3",
+    "generated_at": "2026-03-24T19:09:47Z",
+    "features_dir": "specs/008-managed-knowledge-base//tests/features",
+    "file_count": 3
+  }
+}

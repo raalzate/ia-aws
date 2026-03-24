@@ -1,0 +1,8 @@
+{
+  "testify": {
+    "assertion_hash": "2e375d76dcc8e6826e75d1024a6e65463937cec50c54dd4bc8ce2bffc372743e",
+    "generated_at": "2026-03-24T19:09:47Z",
+    "features_dir": "specs/011-multi-agent-orchestration//tests/features",
+    "file_count": 3
+  }
+}

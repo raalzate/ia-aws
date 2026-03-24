@@ -1,0 +1,8 @@
+{
+  "testify": {
+    "assertion_hash": "eafd3edccb18085cf182dc09e920ce425429b7cc72f278cc7d5aefa48c53a8ae",
+    "generated_at": "2026-03-24T19:09:46Z",
+    "features_dir": "specs/001-rag-assistant//tests/features",
+    "file_count": 3
+  }
+}

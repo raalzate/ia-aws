@@ -1,0 +1,8 @@
+{
+  "testify": {
+    "assertion_hash": "4d97dd1f268bdf201942c4db9bc565a9119e633be6f678f6b4bf209e106d0fc9",
+    "generated_at": "2026-03-24T19:09:47Z",
+    "features_dir": "specs/014-pii-detection-masking//tests/features",
+    "file_count": 3
+  }
+}

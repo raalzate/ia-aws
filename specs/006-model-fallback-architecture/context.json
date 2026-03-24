@@ -1,0 +1,8 @@
+{
+  "testify": {
+    "assertion_hash": "00be1c2950256985ea91950c26679bcfb7ab6ecb9bddc44a6b33c5ee85b55137",
+    "generated_at": "2026-03-24T19:09:46Z",
+    "features_dir": "specs/006-model-fallback-architecture//tests/features",
+    "file_count": 3
+  }
+}

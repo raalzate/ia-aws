@@ -1,0 +1,32 @@
+{
+  "name": "itsmostafa/aws-agent-skills",
+  "version": "5df6da7060ce411e959312f07aa3cc1fad2eedd7",
+  "summary": "Auto-generated tile from GitHub (18 skills)",
+  "private": true,
+  "skills": {
+    "cloudformation": {
+      "path": "skills/cloudformation/SKILL.md"
+    }
+  },
+  "excludes": {
+    "skills": [
+      "api-gateway",
+      "bedrock",
+      "cloudwatch",
+      "cognito",
+      "dynamodb",
+      "ec2",
+      "ecs",
+      "eks",
+      "eventbridge",
+      "iam",
+      "lambda",
+      "rds",
+      "s3",
+      "secrets-manager",
+      "sns",
+      "sqs",
+      "step-functions"
+    ]
+  }
+}
